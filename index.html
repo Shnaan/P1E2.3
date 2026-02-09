@@ -17,21 +17,23 @@
 </head>
 <body>
 <header class="main-header">
-  
+  <section>
     <!-- CV header photo name, headline and contact info goes here -->
-     
-        <img src="photo.jpg" alt="Portrait of Fakhreldin Shanan" width="175" height="175">
+     <div class="image-container">
 
-  
+        <img src="photo.jpg" alt="Portrait of Fakhreldin Shanan" width="175" height="175" class="border-dotted">
+     </div>
+     <div class="name-container">
+
     <h1>Fakhreldin Shanan</h1>
-    <p>Software Engineer (Enterprise Systems) → Modern Frontend Transition</p>
-
-    <address id="address-sec">
-      Email: <a href="mailto:f.shnaan@gmail.com">f.shanan7@gmail.com</a>
-      LinkedIn: <a href="https://www.linkedin.com/in/shnaan/">Linkedin</a>
-      Github: <a href="https://github.com/Shnaan">GitHub</a>
-    </address>
+    </div>
+    <div class="information-container">
+      <p>Email: <a href="mailto:f.shnaan@gmail.com">f.shanan7@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/shnaan/">Linkedin</a></p>
+      <p>Github: <a href="https://github.com/Shnaan">GitHub</a></p>
    
+  </div>
+  </section>
   </header>
 
   <main>
@@ -69,8 +71,11 @@
      
     <!-- Skills section -->
     <!-- Rewrite Key skills section using table -->
-    <table>
-      <caption><h2>Key Skills</h2></caption>
+     <section class="tools">
+        <h2>Key Skills</h2>
+         <div class="container">
+            <table>
+      
       <thead>
         <tr>
           <!-- Programming & Development col. head -->
@@ -104,6 +109,10 @@
         </tr>
       </tbody>
     </table>
+
+         </div>
+     </section>
+  
 
      
     <!-- Professional Experience section -->
@@ -194,14 +203,16 @@
     <!-- Footer section -->
     <footer>
    <!-- contact form section -->
-    <section>
+    <section class="contact">
         <h2>Contact me</h2>
         <!-- conatct form  -->
+         <div class="form-container">
+
              <form action="#" method="post">
                 <p>
                  Interested in working together or have a question? Send a message and I'll reply soon.
                 </p>
-            <div>
+            <div class="text-input-container">
             <!-- Full name input fiels -->
                  <label for="full-name">Full name</label>
                  <input
@@ -214,7 +225,7 @@
                   
               </div> 
               <!-- Email input field -->
-               <div>
+               <div class="text-input-container">
                 <label for="email">Email</label>
                 <input
                 type="text"
@@ -225,6 +236,7 @@
                  >
                </div>
               <!-- Orgnization input field  -->
+               <div class="text-input-container">
                <label for="orgnization">Orgnization</label>
                <input
                 type="text"
@@ -232,8 +244,9 @@
                 name="orgnization"
                 placeholder="Company / School (optional)"
                 >
+                </div>
               <!-- Role input fiels -->
-               <div>
+               <div class="text-input-container">
                 <label for="role">Role</label>
                 <input
                  type="text"
@@ -244,7 +257,7 @@
                  >
                </div>
                <!-- Reason for contact input  -->
-                <div>
+                <div class="select-container">
                 <label for="reason">Reason for contact</label>
                 <select  id="reason" name="reason">
                    <option value="networking">Networking</option>
@@ -255,6 +268,7 @@
                 </select>
                 </div>
                 <!-- favorite code time checkbox -->
+                 <div class="checkbox-container">
                  <fieldset>
                   <legend>When do you prefare to code </legend>
                   <!-- morning time checkbox-->
@@ -279,8 +293,9 @@
                         <label for="time-late">Late night (2 AM 😅)</label>
                     </div>
                  </fieldset>
+                 </div>
                  <!-- Message input textarea -->
-                  <div>
+                  <div class="text-input-container">
                    <label for="message">Message:</label>
                    <textarea
                      id="message"
@@ -292,14 +307,14 @@
 
                   </div>
                   <!-- action buttons -->
-                   <div>
+                   <div class="button-container">
                     <button type="reset">clear</button>
                     <button type="submit">Submit</button>
 
                    </div>
 
              </form>
-
+              </div>
     </section>
     <!-- connect sectionL -->
     <section>
